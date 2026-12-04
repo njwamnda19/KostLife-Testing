@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏠 KostLife
 > **"Your Life, Your Budget, Your Space"**  
 > *Sistem Manajemen Keuangan, Tagihan, dan Jadwal Harian Khusus Anak Kos.*
